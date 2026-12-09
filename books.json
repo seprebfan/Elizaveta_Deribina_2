@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "title": "Seven Pillars of Wisdom",
+    "vendor_code": "BOOK-001",
+    "description": "Т. Э. Лоуренс. Воспоминания автора об участии в Арабском восстании.",
+    "price": 1500,
+    "img": "./images/book1.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Revolt in the Desert",
+    "vendor_code": "BOOK-002",
+    "description": "Т. Э. Лоуренс. Сокращённая версия воспоминаний о событиях Арабского восстания.",
+    "price": 1200,
+    "img": "./images/book2.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Lawrence in Arabia",
+    "vendor_code": "BOOK-003",
+    "description": "Скотт Андерсон. История Лоуренса и политических событий на Ближнем Востоке.",
+    "price": 1800,
+    "img": "./images/book3.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Lawrence of Arabia: The Authorized Biography",
+    "vendor_code": "BOOK-004",
+    "description": "Джереми Уилсон. Подробная биография Лоуренса Аравийского.",
+    "price": 2400,
+    "img": "./images/book4.jpg"
+  },
+  {
+    "id": "5",
+    "title": "A Prince of Our Disorder",
+    "vendor_code": "BOOK-005",
+    "description": "Джон Мак. Исследование жизни и личности Лоуренса Аравийского.",
+    "price": 1900,
+    "img": "./images/book5.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Hero: The Life and Legend of Lawrence of Arabia",
+    "vendor_code": "BOOK-006",
+    "description": "Майкл Корда. Биография Лоуренса, его военная карьера и историческое наследие.",
+    "price": 2100,
+    "img": "./images/book6.jpg"
+  },
+  {
+    "id": "7",
+    "title": "Setting the Desert on Fire",
+    "vendor_code": "BOOK-007",
+    "description": "Джеймс Барр. История Арабского восстания и британской политики в регионе.",
+    "price": 1700,
+    "img": "./images/book7.jpg"
+  },
+  {
+    "id": "8",
+    "title": "Lawrence of Arabia's War",
+    "vendor_code": "BOOK-008",
+    "description": "Нил Фолкнер. Исследование военных событий Арабского восстания.",
+    "price": 1600,
+    "img": "./images/book8.jpg"
+  }
+]

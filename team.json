@@ -1,0 +1,45 @@
+[
+  {
+    "role": "Студентка образовательной программы",
+    "name": "Дерибина Елизавета Дмитриевна",
+    "description": "Студентка образовательной программы «Востоковедение» НИУ ВШЭ — Санкт-Петербург, изучает арабский и персидский языки.",
+    "email": "edderibina@edu.hse.ru",
+    "photo": "images/avatar1.jpg",
+    "links": [
+      {
+        "text": "Контрольная 1",
+        "url": "https://seprebfan.github.io/Elizaveta-Deribina-The-Basics-of-Web-Technologies-2026/"
+      },
+      {
+        "text": "Контрольная 2",
+        "url": "https://seprebfan.github.io/Elizaveta_Deribina_2/"
+      }
+    ]
+  },
+  {
+    "role": "Академический руководитель образовательной программы",
+    "name": "Солощева Мария Алексеевна",
+    "description": "Доцент, заведующий кафедрой китаеведения Института востоковедения и африканистики НИУ ВШЭ — Санкт-Петербург.",
+    "email": "msoloshcheva@hse.ru",
+    "photo": "images/avatar2.jpg",
+    "links": [
+      {
+        "text": "Страница на сайте ВШЭ",
+        "url": "https://www.hse.ru/staff/soloshcheva"
+      }
+    ]
+  },
+  {
+    "role": "Менеджер образовательной программы",
+    "name": "Супонина Елена Алексеевна",
+    "description": "Менеджер образовательной программы «Востоковедение» Института востоковедения и африканистики НИУ ВШЭ — Санкт-Петербург.",
+    "email": "esuponina@hse.ru",
+    "photo": "images/avatar3.jpg",
+    "links": [
+      {
+        "text": "Страница на сайте ВШЭ",
+        "url": "https://www.hse.ru/org/persons/728810443/"
+      }
+    ]
+  }
+]
