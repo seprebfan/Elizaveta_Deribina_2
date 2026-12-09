@@ -2,6 +2,11 @@ fetch("./books.json")
     .then(response => response.json())
     .then(data => {
 
+        console.log(data);
+        console.log(data.map(book => book.title + book.price));
+        console.log(data.map(book => book.title + book.price).join());
+        console.log(data.map(book => book.title + book.price).join(""));
+
         const grid = document.getElementById("shop-grid");
         const search = document.getElementById("search");
         const priceRadio = document.getElementById("price");
