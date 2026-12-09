@@ -1,0 +1,57 @@
+
+:root {
+    --accent: #a77b4f;
+    --dark: #302c25;
+}
+
+
+.bg-brand {
+    background: var(--dark);
+}
+
+
+header.bg-brand {
+    border-bottom: 4px solid var(--accent);
+}
+
+
+.navbar .nav-link {
+    padding: .5rem 1rem;
+    border-radius: .375rem;
+}
+
+
+.navbar .nav-link.active {
+    background: var(--accent);
+    color: #fff;
+}
+
+
+.btn-primary {
+    --bs-btn-bg: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-bg: #85613d;
+    --bs-btn-hover-border-color: #85613d;
+    --bs-btn-active-bg: #70502f;
+    --bs-btn-active-border-color: #70502f;
+}
+
+
+a {
+    color: var(--accent);
+}
+
+
+.photo {
+    width: 180px;
+    height: 180px;
+}
+
+
+.search-box {
+    min-width: 220px;
+}
+
+.pre-line {
+    white-space: pre-line;
+}
